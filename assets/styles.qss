@@ -1,0 +1,91 @@
+/* -------------------------- */
+/*       Global Widget        */
+/* -------------------------- */
+QWidget {
+    background-color: #1a0f2c; /* Dark purple background */
+    color: #e0d9f0; /* Light purple text */
+    font-family: "Segoe UI";
+}
+
+/* -------------------------- */
+/*       QListWidget          */
+/* -------------------------- */
+QListWidget {
+    background: transparent;
+    border: none;
+}
+
+QListWidget::item {
+    padding: 8px;
+    border-radius: 0px; /* flat style */
+}
+
+QListWidget::item:selected {
+    background: #7a52a7; /* purple selection */
+}
+
+/* -------------------------- */
+/*       QPushButton          */
+/* -------------------------- */
+QPushButton {
+    background: #2a1d44; /* dark purple */
+    border: none;
+    padding: 8px;
+    border-radius: 0px; /* flat edges */
+    color: #e0d9f0;
+    font-weight: 500;
+}
+
+QPushButton:hover {
+    background: #3b2670; /* slightly lighter purple on hover */
+}
+
+/* Special Play Button */
+#playButton {
+    background: #7a52a7; /* bright purple accent */
+    font-size: 16px;
+    padding: 12px;
+    border-radius: 4px; /* slight rounding for emphasis */
+}
+
+#playButton:hover {
+    background: #995ec1;
+}
+
+/* -------------------------- */
+/*        QTabWidget          */
+/* -------------------------- */
+QTabWidget::pane {
+    border: none;
+}
+
+QTabBar::tab {
+    background: #2a1d44;
+    padding: 8px 12px;
+    border-radius: 0px; /* flat tabs */
+}
+
+QTabBar::tab:selected {
+    background: #7a52a7;
+}
+
+/* -------------------------- */
+/*      Sidebar Button        */
+/* -------------------------- */
+#sidebarButton {
+    text-align: left;
+    padding: 8px 12px;
+    border: none;
+    background: transparent;
+    color: #e0d9f0;
+    font-weight: 500;
+}
+
+#sidebarButton:hover {
+    background: #3b2670;
+}
+
+#sidebarButton:checked {
+    background: #7a52a7;
+}
+
